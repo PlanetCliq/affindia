@@ -1,0 +1,5 @@
+# Third-party notices
+
+This repository may use third-party libraries, frameworks, fonts, images, APIs, or other assets. Their respective owners retain their rights. Applicable license and attribution terms are determined by each dependency or asset's own license and accompanying notices.
+
+Review dependency manifests and bundled asset directories before redistribution. No additional third-party endorsement is implied by this project.

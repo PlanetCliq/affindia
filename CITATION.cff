@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "If you use or reference this project, cite it using the repository URL."
+title: "Affindia"
+type: software
+url: "https://github.com/PlanetCliq/affindia"
